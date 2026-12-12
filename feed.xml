@@ -3,9 +3,52 @@
   <title>Nibir&#39;s Writings</title>
   <link href="https://nibirsan.org/feed.xml" rel="self"/>
   <link href="https://nibirsan.org/writings"/>
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-12T00:00:00Z</updated>
   <id>https://nibirsan.org/writings</id>
   <author><name>Nibir Sankar</name></author>
+  <entry>
+    <title>IITG&#39;s Online BSc in DS/AI Trimester 1 Experience</title>
+    <link href="https://nibirsan.org/writings/iitg-bsc-ds-ai-tri-1-exp/"/>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <id>https://nibirsan.org/writings/iitg-bsc-ds-ai-tri-1-exp/</id>
+    <content type="html">&lt;p&gt;My first trimester for the quite popular online BSc course in Data Science and AI, offered by IIT Guwahati, just got over. Here’s what I have to take away from it.&lt;/p&gt;
+&lt;p&gt;But before I begin with my commentary, take note:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;I registered for only ONE course this trimester instead of all of the offered FOUR. It was DA104 (Programming in C).&lt;/li&gt;
+&lt;li&gt;I am also preparing full-time for IAT &#39;27, which took most of my mental bandwidth.&lt;/li&gt;
+&lt;li&gt;I am also in a part-time (you can say) offline college, so that also takes my time.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;(I am writing a separate essay on this “juggle” between three different obligations, so stay tuned.)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Feel free to &lt;a href=&quot;mailto:nibir@nibirsan.org&quot;&gt;email me&lt;/a&gt; with your own thoughts of the course (if you’re in it, duh!).&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h2 id=&quot;induction-general-experience&quot; tabindex=&quot;-1&quot;&gt;Induction / General Experience&lt;a class=&quot;header-anchor&quot; href=&quot;https://nibirsan.org/writings/iitg-bsc-ds-ai-tri-1-exp/#induction-general-experience&quot;&gt;&lt;span aria-hidden=&quot;true&quot; class=&quot;header-anchor__symbol&quot;&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;I don’t think you can treat it like an easy side-quest. You cannot be indifferent to it because the course content, which is moderately difficult, &lt;em&gt;will&lt;/em&gt; take time and care. And since there are &lt;strong&gt;weekly&lt;/strong&gt; tests instead (Non-Proctored and Proctored on alternate weeks), you are bound to study for this course consistently. You cannot wait till the last day before exams like we did in school. But even so, my advice would be to optimise it still. If you can half-ass it, you definitely should.&lt;/p&gt;
+&lt;p&gt;One thing is for certain: &lt;em&gt;Your schedule will be packed&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;I didn’t pay attention to the live classes. For my course (DA104), my instructor/professor was somewhat mediocre and I didn’t feel the need to learn &lt;em&gt;from&lt;/em&gt; him. The module-wise slides (that the instructor uses) is given to every week, so I just used those, and learned things by myself/books/LLM. And it’s not just IITG, it’s everywhere: most professors are usually very mediocre. You’re mostly on your own.&lt;/p&gt;
+&lt;p&gt;But there’s also a slack channel (or whatever it’s called). I didn’t really want to join it, because I think it’s just a facade for people to just gossip about things and not really, but I think I’ll give it a shot in the next trimester. Who knows, maybe I’ll find some likeminded people who are also interested in learning? If you’re in this course, you can find the link to the Slack channel in the Coursera course dashboard.&lt;/p&gt;
+&lt;h2 id=&quot;technical-issues-and-advice&quot; tabindex=&quot;-1&quot;&gt;Technical Issues (and advice)&lt;a class=&quot;header-anchor&quot; href=&quot;https://nibirsan.org/writings/iitg-bsc-ds-ai-tri-1-exp/#technical-issues-and-advice&quot;&gt;&lt;span aria-hidden=&quot;true&quot; class=&quot;header-anchor__symbol&quot;&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;When you’re going for an online degree, you’re bound to face technical issues sooner or later. It is annoying, but because you’ll find that these things happen very often, you’ll soon develop a thick skin. Here are some specific problems that you should look out for:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Coursera’s Proctoring Browser doesn’t allow a Linux environment. I had to use Windows for the test.&lt;/li&gt;
+&lt;li&gt;The test browser lags a lot once you’re 15min into the test. This is mostly because of thermal throttling in the CPU, and may differ from hardware. &lt;strong&gt;Solution?&lt;/strong&gt; Limit the CPU to 75%, turn on energy saver, and close all background applications while giving the test.&lt;/li&gt;
+&lt;li&gt;The side camera setup is hit or miss. Your marks may get overridden to 0 for no reason. However, the admins resolve any of such issues (of course, not when you cheat!)&lt;/li&gt;
+&lt;li&gt;Pretty late, or inconsistent replies from the admins staff. This is understandable since they have to cater to &lt;em&gt;so many&lt;/em&gt; students. They do their best. I can sympathise with them, but leaves the student in some kind of limbo as they wait for a reply. It’s honestly pretty anxiety inducing, but things usually resolve positively in the end.&lt;/li&gt;
+&lt;li&gt;You’re going to have to check emails a lot more often than you think. &lt;em&gt;Everything happens through emails&lt;/em&gt;. Important notifications about your tests, as well as campaigns for a lot of stuff that you don’t really need. And you have to do that in the shitty Outlook interface. If you can handle it, great. But I have set myself up with some email Forwarding Rules to the mailbox that I actually use.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;worthiness&quot; tabindex=&quot;-1&quot;&gt;Worthiness&lt;a class=&quot;header-anchor&quot; href=&quot;https://nibirsan.org/writings/iitg-bsc-ds-ai-tri-1-exp/#worthiness&quot;&gt;&lt;span aria-hidden=&quot;true&quot; class=&quot;header-anchor__symbol&quot;&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Taking a course like this forces you into a structure and give you a &lt;em&gt;reason&lt;/em&gt; to study something that you otherwise wouldn’t have thought about. I certainly wouldn’t have studied about C (the language) and low-level programming on my own, (at least, not now), if it weren’t for DA104.&lt;/p&gt;
+&lt;p&gt;And certainly, along with learning new things, it really becomes something that you can add to your resume, which is really nice, I suppose. The societal machine&lt;sup class=&quot;footnote-ref&quot;&gt;&lt;a href=&quot;https://nibirsan.org/writings/iitg-bsc-ds-ai-tri-1-exp/#fn1&quot; id=&quot;fnref1&quot;&gt;[1]&lt;/a&gt;&lt;/sup&gt; likes credentials, so you gotta feed it sometimes, and I think this course is an efficient way to do so.&lt;/p&gt;
+&lt;p&gt;I do think it’s worth the time and money. Though I admit that it’s sometimes a pain in the ass. And to be honest, it’s too soon to tell. Trimester 1 was fine. But I haven’t seen the full course-load yet, so I don’t really have the full data. But I have committed myself to this. I plan to finish this degree in 6 years, along side a full-time offline degree (I hope I get into my dream institute.)&lt;/p&gt;
+&lt;p&gt;I am actually waiting for the offline, IRL live event, the AI Confluence at IITG on 26-27 December. I hope to meet really cool people there and learn a lot of things. I think it will be fun.&lt;/p&gt;
+&lt;hr class=&quot;footnotes-sep&quot; /&gt;
+&lt;section class=&quot;footnotes&quot;&gt;
+&lt;ol class=&quot;footnotes-list&quot;&gt;
+&lt;li id=&quot;fn1&quot; class=&quot;footnote-item&quot;&gt;&lt;p&gt;Byung-Chul Han describes the modern society as the “Achievement Society” characterised by its chase for achievements, the presence of excess positivitiy, reduction of the human to &lt;em&gt;animal laborans&lt;/em&gt;, and a shift from Foucault’s “Disciplinary Society” &lt;a href=&quot;https://nibirsan.org/writings/iitg-bsc-ds-ai-tri-1-exp/#fnref1&quot; class=&quot;footnote-backref&quot;&gt;↩︎&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/section&gt;
+</content>
+  </entry>
   <entry>
     <title>What to do when things don&#39;t work</title>
     <link href="https://nibirsan.org/writings/what-to-do-when-things-dont-work/"/>
@@ -1722,9 +1765,9 @@ In its blazing funeral pyre.&lt;/p&gt;
 &lt;h2 id=&quot;formal-proof&quot; tabindex=&quot;-1&quot;&gt;Formal Proof&lt;a class=&quot;header-anchor&quot; href=&quot;https://nibirsan.org/writings/everything-is-done-ad-hoc-even-this-post/#formal-proof&quot;&gt;&lt;span aria-hidden=&quot;true&quot; class=&quot;header-anchor__symbol&quot;&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;I am claiming that everything (i.e., every activity that can be done by a human being) is done &lt;em&gt;ad hoc&lt;/em&gt;.&lt;/p&gt;
 &lt;p&gt;So, let 
-    &lt;span id=&quot;mjx-0f6239b&quot;&gt;
+    &lt;span id=&quot;mjx-ee6f3c58&quot;&gt;
       &lt;style&gt;
-      #mjx-0f6239b{
+      #mjx-ee6f3c58{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
@@ -1883,9 +1926,9 @@ g[data-mml-node=&quot;xypic&quot;] path {
       &lt;mjx-container class=&quot;MathJax&quot; jax=&quot;SVG&quot; style=&quot;position: relative;&quot;&gt;&lt;svg style=&quot;vertical-align: -0.025ex;&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1.294ex&quot; height=&quot;1.025ex&quot; role=&quot;img&quot; focusable=&quot;false&quot; viewBox=&quot;0 -442 572 453&quot; aria-hidden=&quot;true&quot;&gt;&lt;g stroke=&quot;currentColor&quot; fill=&quot;currentColor&quot; stroke-width=&quot;0&quot; transform=&quot;scale(1,-1)&quot;&gt;&lt;g data-mml-node=&quot;math&quot;&gt;&lt;g data-mml-node=&quot;mi&quot;&gt;&lt;path data-c=&quot;1D465&quot; d=&quot;M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;/g&gt;&lt;/g&gt;&lt;/svg&gt;&lt;mjx-assistive-mml unselectable=&quot;on&quot; display=&quot;inline&quot;&gt;&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/math&gt;&lt;/mjx-assistive-mml&gt;&lt;/mjx-container&gt;
     &lt;/span&gt;
    denote any activity. And let 
-    &lt;span id=&quot;mjx-e97e515&quot;&gt;
+    &lt;span id=&quot;mjx-a4f766f&quot;&gt;
       &lt;style&gt;
-      #mjx-e97e515{
+      #mjx-a4f766f{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
@@ -2046,9 +2089,9 @@ g[data-mml-node=&quot;xypic&quot;] path {
    be the property of “being done &lt;em&gt;ad hoc&lt;/em&gt;”.&lt;/p&gt;
 &lt;p&gt;The claim, expressed in logical notation, is:&lt;/p&gt;
 
-    &lt;span id=&quot;mjx-27b11a58&quot;&gt;
+    &lt;span id=&quot;mjx-4e96cd98&quot;&gt;
       &lt;style&gt;
-      #mjx-27b11a58{
+      #mjx-4e96cd98{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
@@ -2207,9 +2250,9 @@ g[data-mml-node=&quot;xypic&quot;] path {
       &lt;mjx-container class=&quot;MathJax&quot; jax=&quot;SVG&quot; display=&quot;true&quot; style=&quot;position: relative;&quot;&gt;&lt;svg style=&quot;vertical-align: -0.566ex;&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;8.561ex&quot; height=&quot;2.262ex&quot; role=&quot;img&quot; focusable=&quot;false&quot; viewBox=&quot;0 -750 3784 1000&quot; aria-hidden=&quot;true&quot;&gt;&lt;g stroke=&quot;currentColor&quot; fill=&quot;currentColor&quot; stroke-width=&quot;0&quot; transform=&quot;scale(1,-1)&quot;&gt;&lt;g data-mml-node=&quot;math&quot;&gt;&lt;g data-mml-node=&quot;mtable&quot;&gt;&lt;g data-mml-node=&quot;mtr&quot;&gt;&lt;g data-mml-node=&quot;mtd&quot;&gt;&lt;g data-mml-node=&quot;mi&quot;&gt;&lt;path data-c=&quot;2200&quot; d=&quot;M0 673Q0 684 7 689T20 694Q32 694 38 680T82 567L126 451H430L473 566Q483 593 494 622T512 668T519 685Q524 694 538 694Q556 692 556 674Q556 670 426 329T293 -15Q288 -22 278 -22T263 -15Q260 -11 131 328T0 673ZM414 410Q414 411 278 411T142 410L278 55L414 410Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mi&quot; transform=&quot;translate(556,0)&quot;&gt;&lt;path data-c=&quot;1D465&quot; d=&quot;M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mo&quot; transform=&quot;translate(1128,0)&quot;&gt;&lt;path data-c=&quot;5B&quot; d=&quot;M118 -250V750H255V710H158V-210H255V-250H118Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mi&quot; transform=&quot;translate(1406,0)&quot;&gt;&lt;path data-c=&quot;1D434&quot; d=&quot;M208 74Q208 50 254 46Q272 46 272 35Q272 34 270 22Q267 8 264 4T251 0Q249 0 239 0T205 1T141 2Q70 2 50 0H42Q35 7 35 11Q37 38 48 46H62Q132 49 164 96Q170 102 345 401T523 704Q530 716 547 716H555H572Q578 707 578 706L606 383Q634 60 636 57Q641 46 701 46Q726 46 726 36Q726 34 723 22Q720 7 718 4T704 0Q701 0 690 0T651 1T578 2Q484 2 455 0H443Q437 6 437 9T439 27Q443 40 445 43L449 46H469Q523 49 533 63L521 213H283L249 155Q208 86 208 74ZM516 260Q516 271 504 416T490 562L463 519Q447 492 400 412L310 260L413 259Q516 259 516 260Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mo&quot; transform=&quot;translate(2156,0)&quot;&gt;&lt;path data-c=&quot;28&quot; d=&quot;M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mi&quot; transform=&quot;translate(2545,0)&quot;&gt;&lt;path data-c=&quot;1D465&quot; d=&quot;M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mo&quot; transform=&quot;translate(3117,0)&quot;&gt;&lt;path data-c=&quot;29&quot; d=&quot;M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mo&quot; transform=&quot;translate(3506,0)&quot;&gt;&lt;path data-c=&quot;5D&quot; d=&quot;M22 710V750H159V-250H22V-210H119V710H22Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;/g&gt;&lt;/g&gt;&lt;/g&gt;&lt;/g&gt;&lt;/g&gt;&lt;/svg&gt;&lt;mjx-assistive-mml unselectable=&quot;on&quot; display=&quot;block&quot;&gt;&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot; display=&quot;block&quot;&gt;&lt;mtable displaystyle=&quot;true&quot; columnalign=&quot;left&quot; columnspacing=&quot;1em&quot; rowspacing=&quot;3pt&quot;&gt;&lt;mtr&gt;&lt;mtd&gt;&lt;mi mathvariant=&quot;normal&quot;&gt;∀&lt;/mi&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo stretchy=&quot;false&quot;&gt;[&lt;/mo&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo stretchy=&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo stretchy=&quot;false&quot;&gt;)&lt;/mo&gt;&lt;mo stretchy=&quot;false&quot;&gt;]&lt;/mo&gt;&lt;/mtd&gt;&lt;/mtr&gt;&lt;/mtable&gt;&lt;/math&gt;&lt;/mjx-assistive-mml&gt;&lt;/mjx-container&gt;
     &lt;/span&gt;
   &lt;p&gt;(for all 
-    &lt;span id=&quot;mjx-25018988&quot;&gt;
+    &lt;span id=&quot;mjx-04bf4e98&quot;&gt;
       &lt;style&gt;
-      #mjx-25018988{
+      #mjx-04bf4e98{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
@@ -2368,9 +2411,9 @@ g[data-mml-node=&quot;xypic&quot;] path {
       &lt;mjx-container class=&quot;MathJax&quot; jax=&quot;SVG&quot; style=&quot;position: relative;&quot;&gt;&lt;svg style=&quot;vertical-align: -0.025ex;&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1.294ex&quot; height=&quot;1.025ex&quot; role=&quot;img&quot; focusable=&quot;false&quot; viewBox=&quot;0 -442 572 453&quot; aria-hidden=&quot;true&quot;&gt;&lt;g stroke=&quot;currentColor&quot; fill=&quot;currentColor&quot; stroke-width=&quot;0&quot; transform=&quot;scale(1,-1)&quot;&gt;&lt;g data-mml-node=&quot;math&quot;&gt;&lt;g data-mml-node=&quot;mi&quot;&gt;&lt;path data-c=&quot;1D465&quot; d=&quot;M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;/g&gt;&lt;/g&gt;&lt;/svg&gt;&lt;mjx-assistive-mml unselectable=&quot;on&quot; display=&quot;inline&quot;&gt;&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/math&gt;&lt;/mjx-assistive-mml&gt;&lt;/mjx-container&gt;
     &lt;/span&gt;
   , 
-    &lt;span id=&quot;mjx-22c3c978&quot;&gt;
+    &lt;span id=&quot;mjx-8daedb6&quot;&gt;
       &lt;style&gt;
-      #mjx-22c3c978{
+      #mjx-8daedb6{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
@@ -2532,9 +2575,9 @@ g[data-mml-node=&quot;xypic&quot;] path {
 &lt;p&gt;To prove this, we must show that its &lt;strong&gt;negation is false&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;Therefore…&lt;/p&gt;
 
-    &lt;span id=&quot;mjx-ee841498&quot;&gt;
+    &lt;span id=&quot;mjx-8fcc0b48&quot;&gt;
       &lt;style&gt;
-      #mjx-ee841498{
+      #mjx-8fcc0b48{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
@@ -2693,9 +2736,9 @@ g[data-mml-node=&quot;xypic&quot;] path {
       &lt;mjx-container class=&quot;MathJax&quot; jax=&quot;SVG&quot; display=&quot;true&quot; style=&quot;position: relative;&quot;&gt;&lt;svg style=&quot;vertical-align: -0.566ex;&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;10.07ex&quot; height=&quot;2.262ex&quot; role=&quot;img&quot; focusable=&quot;false&quot; viewBox=&quot;0 -750 4451 1000&quot; aria-hidden=&quot;true&quot;&gt;&lt;g stroke=&quot;currentColor&quot; fill=&quot;currentColor&quot; stroke-width=&quot;0&quot; transform=&quot;scale(1,-1)&quot;&gt;&lt;g data-mml-node=&quot;math&quot;&gt;&lt;g data-mml-node=&quot;mtable&quot;&gt;&lt;g data-mml-node=&quot;mtr&quot;&gt;&lt;g data-mml-node=&quot;mtd&quot;&gt;&lt;g data-mml-node=&quot;mi&quot;&gt;&lt;path data-c=&quot;2203&quot; d=&quot;M56 661T56 674T70 694H487Q497 686 500 679V15Q497 10 487 1L279 0H70Q56 7 56 20T70 40H460V327H84Q70 334 70 347T84 367H460V654H70Q56 661 56 674Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mi&quot; transform=&quot;translate(556,0)&quot;&gt;&lt;path data-c=&quot;1D465&quot; d=&quot;M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mo&quot; transform=&quot;translate(1128,0)&quot;&gt;&lt;path data-c=&quot;5B&quot; d=&quot;M118 -250V750H255V710H158V-210H255V-250H118Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mi&quot; transform=&quot;translate(1406,0)&quot;&gt;&lt;path data-c=&quot;AC&quot; d=&quot;M56 323T56 336T70 356H596Q603 353 611 343V102Q598 89 591 89Q587 89 584 90T579 94T575 98T572 102L571 209V316H70Q56 323 56 336Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mi&quot; transform=&quot;translate(2073,0)&quot;&gt;&lt;path data-c=&quot;1D434&quot; d=&quot;M208 74Q208 50 254 46Q272 46 272 35Q272 34 270 22Q267 8 264 4T251 0Q249 0 239 0T205 1T141 2Q70 2 50 0H42Q35 7 35 11Q37 38 48 46H62Q132 49 164 96Q170 102 345 401T523 704Q530 716 547 716H555H572Q578 707 578 706L606 383Q634 60 636 57Q641 46 701 46Q726 46 726 36Q726 34 723 22Q720 7 718 4T704 0Q701 0 690 0T651 1T578 2Q484 2 455 0H443Q437 6 437 9T439 27Q443 40 445 43L449 46H469Q523 49 533 63L521 213H283L249 155Q208 86 208 74ZM516 260Q516 271 504 416T490 562L463 519Q447 492 400 412L310 260L413 259Q516 259 516 260Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mo&quot; transform=&quot;translate(2823,0)&quot;&gt;&lt;path data-c=&quot;28&quot; d=&quot;M94 250Q94 319 104 381T127 488T164 576T202 643T244 695T277 729T302 750H315H319Q333 750 333 741Q333 738 316 720T275 667T226 581T184 443T167 250T184 58T225 -81T274 -167T316 -220T333 -241Q333 -250 318 -250H315H302L274 -226Q180 -141 137 -14T94 250Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mi&quot; transform=&quot;translate(3212,0)&quot;&gt;&lt;path data-c=&quot;1D465&quot; d=&quot;M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mo&quot; transform=&quot;translate(3784,0)&quot;&gt;&lt;path data-c=&quot;29&quot; d=&quot;M60 749L64 750Q69 750 74 750H86L114 726Q208 641 251 514T294 250Q294 182 284 119T261 12T224 -76T186 -143T145 -194T113 -227T90 -246Q87 -249 86 -250H74Q66 -250 63 -250T58 -247T55 -238Q56 -237 66 -225Q221 -64 221 250T66 725Q56 737 55 738Q55 746 60 749Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;g data-mml-node=&quot;mo&quot; transform=&quot;translate(4173,0)&quot;&gt;&lt;path data-c=&quot;5D&quot; d=&quot;M22 710V750H159V-250H22V-210H119V710H22Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;/g&gt;&lt;/g&gt;&lt;/g&gt;&lt;/g&gt;&lt;/g&gt;&lt;/svg&gt;&lt;mjx-assistive-mml unselectable=&quot;on&quot; display=&quot;block&quot;&gt;&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot; display=&quot;block&quot;&gt;&lt;mtable displaystyle=&quot;true&quot; columnalign=&quot;left&quot; columnspacing=&quot;1em&quot; rowspacing=&quot;3pt&quot;&gt;&lt;mtr&gt;&lt;mtd&gt;&lt;mi mathvariant=&quot;normal&quot;&gt;∃&lt;/mi&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo stretchy=&quot;false&quot;&gt;[&lt;/mo&gt;&lt;mi mathvariant=&quot;normal&quot;&gt;¬&lt;/mi&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo stretchy=&quot;false&quot;&gt;(&lt;/mo&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo stretchy=&quot;false&quot;&gt;)&lt;/mo&gt;&lt;mo stretchy=&quot;false&quot;&gt;]&lt;/mo&gt;&lt;/mtd&gt;&lt;/mtr&gt;&lt;/mtable&gt;&lt;/math&gt;&lt;/mjx-assistive-mml&gt;&lt;/mjx-container&gt;
     &lt;/span&gt;
   &lt;p&gt;(there exists an activity 
-    &lt;span id=&quot;mjx-7c47b028&quot;&gt;
+    &lt;span id=&quot;mjx-7e99e968&quot;&gt;
       &lt;style&gt;
-      #mjx-7c47b028{
+      #mjx-7e99e968{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
@@ -2854,9 +2897,9 @@ g[data-mml-node=&quot;xypic&quot;] path {
       &lt;mjx-container class=&quot;MathJax&quot; jax=&quot;SVG&quot; style=&quot;position: relative;&quot;&gt;&lt;svg style=&quot;vertical-align: -0.025ex;&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1.294ex&quot; height=&quot;1.025ex&quot; role=&quot;img&quot; focusable=&quot;false&quot; viewBox=&quot;0 -442 572 453&quot; aria-hidden=&quot;true&quot;&gt;&lt;g stroke=&quot;currentColor&quot; fill=&quot;currentColor&quot; stroke-width=&quot;0&quot; transform=&quot;scale(1,-1)&quot;&gt;&lt;g data-mml-node=&quot;math&quot;&gt;&lt;g data-mml-node=&quot;mi&quot;&gt;&lt;path data-c=&quot;1D465&quot; d=&quot;M52 289Q59 331 106 386T222 442Q257 442 286 424T329 379Q371 442 430 442Q467 442 494 420T522 361Q522 332 508 314T481 292T458 288Q439 288 427 299T415 328Q415 374 465 391Q454 404 425 404Q412 404 406 402Q368 386 350 336Q290 115 290 78Q290 50 306 38T341 26Q378 26 414 59T463 140Q466 150 469 151T485 153H489Q504 153 504 145Q504 144 502 134Q486 77 440 33T333 -11Q263 -11 227 52Q186 -10 133 -10H127Q78 -10 57 16T35 71Q35 103 54 123T99 143Q142 143 142 101Q142 81 130 66T107 46T94 41L91 40Q91 39 97 36T113 29T132 26Q168 26 194 71Q203 87 217 139T245 247T261 313Q266 340 266 352Q266 380 251 392T217 404Q177 404 142 372T93 290Q91 281 88 280T72 278H58Q52 284 52 289Z&quot;&gt;&lt;/path&gt;&lt;/g&gt;&lt;/g&gt;&lt;/g&gt;&lt;/svg&gt;&lt;mjx-assistive-mml unselectable=&quot;on&quot; display=&quot;inline&quot;&gt;&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/math&gt;&lt;/mjx-assistive-mml&gt;&lt;/mjx-container&gt;
     &lt;/span&gt;
    such that 
-    &lt;span id=&quot;mjx-ed6d93a&quot;&gt;
+    &lt;span id=&quot;mjx-305bd1a&quot;&gt;
       &lt;style&gt;
-      #mjx-ed6d93a{
+      #mjx-305bd1a{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
@@ -3019,9 +3062,9 @@ g[data-mml-node=&quot;xypic&quot;] path {
 &lt;p&gt;But we are left with a problem. We need to show that such an activity &lt;strong&gt;does not exist&lt;/strong&gt;, which means analysing &lt;em&gt;every&lt;/em&gt; activity for the property. The path to the solution becomes circular.&lt;/p&gt;
 &lt;p&gt;Even with our vast reservoir of experience or knowledge, we cannot, pragmatically, do that.&lt;/p&gt;
 &lt;p&gt;But instead, we &lt;em&gt;can&lt;/em&gt; prove that our initial assumption (
-    &lt;span id=&quot;mjx-b6313c6&quot;&gt;
+    &lt;span id=&quot;mjx-5d474a2&quot;&gt;
       &lt;style&gt;
-      #mjx-b6313c6{
+      #mjx-5d474a2{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
@@ -3235,9 +3278,9 @@ Topic; and forever.&lt;/p&gt;
 &lt;h2 id=&quot;presenting-k-ratings&quot; tabindex=&quot;-1&quot;&gt;Presenting: k-ratings&lt;a class=&quot;header-anchor&quot; href=&quot;https://nibirsan.org/writings/k-ratings-prioritise-efficiently/#presenting-k-ratings&quot;&gt;&lt;span aria-hidden=&quot;true&quot; class=&quot;header-anchor__symbol&quot;&gt;#&lt;/span&gt;&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;k-ratings are my way to identify which tasks are more appropriate to do at the moment &lt;strong&gt;without any bullshit&lt;/strong&gt;. It is Eisenhower Matrix on steroids.&lt;/p&gt;
 
-    &lt;span id=&quot;mjx-30ce4a2&quot;&gt;
+    &lt;span id=&quot;mjx-be9e97&quot;&gt;
       &lt;style&gt;
-      #mjx-30ce4a2{
+      #mjx-be9e97{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
@@ -3407,9 +3450,9 @@ g[data-mml-node=&quot;xypic&quot;] path {
 &lt;li&gt;Make a list&lt;/li&gt;
 &lt;li&gt;Assign values to &lt;code&gt;Alignment&lt;/code&gt;, &lt;code&gt;Importance&lt;/code&gt; and &lt;code&gt;Urgency&lt;/code&gt;.&lt;/li&gt;
 &lt;li&gt;
-    &lt;span id=&quot;mjx-b1a8d618&quot;&gt;
+    &lt;span id=&quot;mjx-e9e854e8&quot;&gt;
       &lt;style&gt;
-      #mjx-b1a8d618{
+      #mjx-e9e854e8{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
@@ -3570,9 +3613,9 @@ g[data-mml-node=&quot;xypic&quot;] path {
    = (alignment + importance) x urgency.&lt;/li&gt;
 &lt;li&gt;Sort descending.&lt;/li&gt;
 &lt;li&gt;(&lt;strong&gt;!!!&lt;/strong&gt;) Remove anything with 
-    &lt;span id=&quot;mjx-b29030b&quot;&gt;
+    &lt;span id=&quot;mjx-e65ea56&quot;&gt;
       &lt;style&gt;
-      #mjx-b29030b{
+      #mjx-e65ea56{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
@@ -3732,9 +3775,9 @@ g[data-mml-node=&quot;xypic&quot;] path {
     &lt;/span&gt;
   . Trust me, you don’t need them weeds.&lt;/li&gt;
 &lt;li&gt;If anything with equal 
-    &lt;span id=&quot;mjx-6f1acfc8&quot;&gt;
+    &lt;span id=&quot;mjx-dc893318&quot;&gt;
       &lt;style&gt;
-      #mjx-6f1acfc8{
+      #mjx-dc893318{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
@@ -3895,9 +3938,9 @@ g[data-mml-node=&quot;xypic&quot;] path {
    value, prefer the one with higher urgency. If equal urgency, prefer the one with higher importance… and so on.&lt;/li&gt;
 &lt;/ol&gt;
 
-    &lt;span id=&quot;mjx-b4bff6c&quot;&gt;
+    &lt;span id=&quot;mjx-dab67968&quot;&gt;
       &lt;style&gt;
-      #mjx-b4bff6c{
+      #mjx-dab67968{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
@@ -4062,9 +4105,9 @@ g[data-mml-node=&quot;xypic&quot;] path {
 &lt;p&gt;According to the rules,&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;&lt;code&gt;SAT Prep&lt;/code&gt; has the highest 
-    &lt;span id=&quot;mjx-4788bde&quot;&gt;
+    &lt;span id=&quot;mjx-2808d54&quot;&gt;
       &lt;style&gt;
-      #mjx-4788bde{
+      #mjx-2808d54{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
@@ -4225,9 +4268,9 @@ g[data-mml-node=&quot;xypic&quot;] path {
    rating, and so it is the priority task.&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;Music Theory&lt;/code&gt; and &lt;code&gt;Playing Games&lt;/code&gt; should be cut off from the list.&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;Math Course&lt;/code&gt; and &lt;code&gt;Babysitting Thor&lt;/code&gt; have the same 
-    &lt;span id=&quot;mjx-8191c01&quot;&gt;
+    &lt;span id=&quot;mjx-73bfc15&quot;&gt;
       &lt;style&gt;
-      #mjx-8191c01{
+      #mjx-73bfc15{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
@@ -5663,9 +5706,9 @@ I seek a long, dreamy sleep.&lt;/p&gt;
 &lt;li&gt;Died: &amp;gt;39 times (we’ll take it to be 39)&lt;/li&gt;
 &lt;li&gt;% Human: 2&lt;/li&gt;
 &lt;li&gt;Average part of himself left every time he dies: 
-    &lt;span id=&quot;mjx-ada228d&quot;&gt;
+    &lt;span id=&quot;mjx-8a98c9e8&quot;&gt;
       &lt;style&gt;
-      #mjx-ada228d{
+      #mjx-8a98c9e8{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
@@ -5826,9 +5869,9 @@ g[data-mml-node=&quot;xypic&quot;] path {
   &lt;/li&gt;
 &lt;/ul&gt;
 
-    &lt;span id=&quot;mjx-92b8f418&quot;&gt;
+    &lt;span id=&quot;mjx-e0e43788&quot;&gt;
       &lt;style&gt;
-      #mjx-92b8f418{
+      #mjx-e0e43788{
         display:contents;
         mjx-assistive-mml {
           user-select: text !important;
